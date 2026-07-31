@@ -53,3 +53,4 @@ i felt that drums are too loud and sometimes the piano melodies is not right at 
 Beats :Speed + Volume
 Piano :Pitch + Volume
 at that time it was good but something is missing it just felt like drums and piano but not connected which made the sound of some words so bad even if you try to control it so i added Harmony adds a higher note,Echo effect and bass it was optional so when you feel like it is needed you can use it .but then i didnt really see that bass did a big change because the Harmony and echo was dominant i tried to fix the bass so it make an effect but it wasnt really working so i just remove it.
+(it is not perfect i ddint like the sound yet ,the idea in my mind was way better hhh i will try to  improve it later)
