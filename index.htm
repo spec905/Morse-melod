@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="text">
+        <h1>THE MORSE MELODY</h1>
+        <textarea id="msj" placeholder="type to hear"></textarea>
+        <div class="play">
+            <!-- play the melody-->
+            <button id="playbtn"> play the song</button>
+            <!--see the morse code-->
+            <button id="revealbtn" class="revealbtn">see morse</button>
+        </div>
+        <div class="morse-line" id="morse"></div>
+        <div class="controls">
+            <div class="control-grp">
+                <h3>Beats</h3>
+                <div class="sliders">
+                    <div class="slider">
+                        <label>Speed</slabel>
+                        <input type="range" id="beatSpeed" min="0" max="150" value="0">
+                        <span id="beatSpeedVal">0</span>
+                    </div>
+                    <div class="slider">
+                        <label>Volume</label>
+                        <input type="range" id="beatVolume" min="0" max="100" value="0">
+                        <span id="beatVolumeVal">0</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--Piano controls-->
+        <div class="controls"></div>
+            <div class="control-grp">
+                <h3>Beats</h3>
+                <div class="sliders">
+                    <div class="slider">
+                        <label>Pitch</label>
+                        <input type="range" id="pianoPitch" min="40" max="127" step="1" value="0">
+                        <span id="pianoPitchVal">0</span>
+                    </div>
+                    <div class="slider">
+                        <label>Volume</label>
+                        <input type="range" id="pianoVolume" min="0" max="100" value="70">
+                        <span id="pianoVolumeVal">0</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="control-grp">
+            <div class="extras">
+                    <label class="toggle"><input type="checkbox" id="harmonyToggle" checked> Harmony</label>
+                    <label class="toggle"><input type="checkbox" id="echoToggle" checked> Echo</label>
+                    <label class="toggle"><input type="checkbox" id="snareToggle" checked> Snare</label>
+    
+            </div>
+        </div>
+    </div>
+    <script src="sript.js"></script>
+    
+</body>
+</html>
